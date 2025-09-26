@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Fylo data storage component</title>
+
+    <style>
+      body {
+        font-size: 14px;
+        color: hsl(229, 7%, 55%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: hsl(229, 57%, 11%);
+        background-image: url(images/bg-desktop.png);
+        background-repeat: no-repeat;
+        background-position-y: 400px;
+        background-size: cover;
+        min-height: 600px;
+      }
+      .container {
+        margin-top: -100px;
+        gap: 20px;
+        width: 800px;
+
+        display: flex;
+        transform: scale(1.3);
+      }
+      .logo-icon {
+        margin-top: 105px;
+        height: 100px;
+        padding: 40px;
+        border-radius: 10px 50px 10px 10px;
+        justify-content: end;
+        gap: 20px;
+        flex: 1;
+        background-color: hsl(228, 56%, 26%);
+        display: flex;
+        flex-direction: column;
+      }
+      .information {
+        border-radius: 10px;
+        padding: 20px;
+        background-color: hsl(228, 56%, 26%);
+
+        display: flex;
+        justify-content: end;
+        flex-direction: column;
+      }
+      .logo {
+        width: 100px;
+        height: 30px;
+      }
+      .icon {
+        display: flex;
+        gap: 10px;
+        height: 40px;
+        align-items: center;
+      }
+      .box > img {
+        width: 20px;
+        height: 20px;
+      }
+      .box {
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: hsl(229, 57%, 11%);
+        width: 40px;
+        height: 40px;
+      }
+      .gb {
+        display: flex;
+        justify-content: space-between;
+      }
+      .figure {
+        margin-top: 40px;
+        margin-left: 280px;
+        display: flex;
+        width: 220px;
+        height: 100px;
+        position: relative;
+      }
+      .text {
+        margin-right: 50px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        position: absolute;
+        top: 50px;
+        right: 0px;
+        left: 30px;
+      }
+      .figure > img {
+        margin-top: 30px;
+        width: 200px;
+        height: 150px;
+      }
+      .text > .gb-left {
+        width: 70px;
+      }
+      .general {
+        display: flex;
+        flex-direction: column;
+        flex: 2;
+      }
+
+      .progress-container {
+        margin: 15px 0;
+      }
+
+      .progress-bar {
+        width: 100%;
+        height: 20px;
+        background-color: hsl(229, 57%, 11%);
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .progress-fill {
+        width: 81.5%;
+        height: 100%;
+        background: linear-gradient(
+          to right,
+          hsl(6, 100%, 80%),
+          hsl(335, 100%, 65%)
+        );
+        border-radius: 10px;
+        position: relative;
+      }
+
+      .progress-dot {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 12px;
+        height: 12px;
+        background-color: white;
+        border-radius: 50%;
+        border: 2px solid hsl(229, 57%, 11%);
+      }
+
+      
+      @media (max-width: 768px) {
+        body {
+          background-image: url(images/bg-mobile.png);
+          background-position: center;
+          height: 100vh;
+          padding: 20px;
+        }
+
+        .container {
+          flex-direction: column;
+          width: 100%;
+          
+          transform: scale(1);
+          gap: 15px;
+        }
+
+        .logo-icon {
+         
+          padding: 30px;
+          border-radius: 10px 50px 10px 10px;
+        }
+
+        .information {
+          padding: 30px 25px;
+          text-align: center;
+        }
+
+        .figure {
+          margin: 0;
+          position: relative;
+          width: 100%;
+          
+          justify-content: center;
+          display: flex;
+        }
+
+        .figure > img {
+          width: 180px;
+          
+          margin: 0;
+        }
+
+        .text {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          margin: 0;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+
+        .text > .add-gb {
+          font-size: 24px;
+        }
+
+        .text > .gb-left {
+          font-size: 12px;
+          
+        }
+
+        .gb {
+          margin-top: 10px;
+        }
+
+        .progress-container {
+          margin: 20px 0;
+        }
+
+        .progress-bar {
+          height: 15px;
+        }
+
+        .progress-dot {
+          width: 10px;
+          height: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo-icon">
+        <img class="logo" src="images/logo.svg" alt="" />
+        <div class="icon">
+          <div class="box"><img src="images/icon-document.svg" alt="" /></div>
+          <div class="box"><img src="images/icon-folder.svg" alt="" /></div>
+          <div class="box"><img src="images/icon-upload.svg" alt="" /></div>
+        </div>
+      </div>
+      <div class="general">
+        <div class="figure">
+          <img src="images/Group 1.svg" alt="" />
+          <div class="text">
+            <p class="add-gb">
+              <span style="font-size: 30px"><strong>1</strong></span
+              ><span style="font-size: 40px"><strong>8</strong></span
+              ><span style="font-size: 40px"><strong>5</strong></span>
+            </p>
+            <p class="gb-left">GB LEFT</p>
+          </div>
+        </div>
+        <div class="information">
+          <p>
+            You’ve used <span style="color: white">815 GB</span> of your storage
+          </p>
+          <div class="progress-container">
+            <div class="progress-bar">
+              <div class="progress-fill"></div>
+              <div class="progress-dot"></div>
+            </div>
+          </div>
+
+          <div class="gb">
+            <p>0 GB</p>
+            <p>1000 GB</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: aqua;
+      }
+      .storage-box {
+        position: relative;
+        display: inline-block;
+        background: #fff; /* белый фон */
+        color: #000; /* текст чёрный */
+        font-weight: bold;
+        padding: 10px 20px;
+        border-radius: 6px;
+      }
+
+      /* хвостик снизу */
+      .storage-box::after {
+        content: "";
+        position: absolute;
+        bottom: -10px; /* чуть ниже блока */
+        right: 20px; /* где будет хвостик */
+        width: 0;
+        height: 0;
+        border-left: 10px solid transparent;
+        border-right: 10px solid transparent;
+        border-top: 10px solid #fff; /* треугольник того же цвета, что фон */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="storage-box">
+      <span>185 <small>GB LEFT</small></span>
+    </div>
+  </body>
+</html>
